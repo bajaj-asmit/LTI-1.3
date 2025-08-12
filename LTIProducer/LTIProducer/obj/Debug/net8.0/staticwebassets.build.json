@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8pU8FKGka2937pCEO/6hys922JQVq0IdJRD6uD23BVU=",
+  "Source": "LTIProducer",
+  "BasePath": "_content/LTIProducer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
